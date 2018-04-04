@@ -1,1 +1,12 @@
 Welcome to the HCI426A wiki!
+
+## Phase 0
+* [Brainstorming](https://github.com/jim6829/HCI426A/wiki/Brainstorming)
+
+## Phase 1
+
+## Phase 2
+
+## Phase 3
+
+## Phase 4
