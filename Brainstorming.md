@@ -1,3 +1,5 @@
+# **Electronic Music** was selected as our project theme!
+
 ## Finalist
 1. **자동차 사고 처리 안내**
   - 좋은 상호작용 접근법을 찾는 것이 좋음. (abstract case를 사용한 시뮬레이션) + 법률 공부
