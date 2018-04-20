@@ -1,6 +1,6 @@
 ## Scope
 
-### Real User
+### End User
 1. **Primary (순수한 흥미)**
 - 프로페셔널
 - 평론가
