@@ -11,7 +11,13 @@
 05. KAOSS PAD와 같은 UI를 사용해서, phaser, reverb, delay와 같은 성질을 학습
 06. 누구나 알 만한 곡을 해체해서 Launchpad스럽게 해놓기 (ex. Avicii) -> intuitive함을 강조
 07. (06에 이어서) 버튼을 눌렀을 때, 해당 음악적 요소의 명칭이 무엇인지 알려주기 -> module로써 사용
-08. 
+08. (01에 이어서) 시각화 제공 (ex. VJ loop, beeple VJ loops)
+09. (01에 대해서) beat가 있는 것만 사용? easy listening? lounge music 포함 여부?
+10. (01에 대해서) Subgenre에 대한 언급은 굳이 하지 않고
+11. (01에 대해서) 대신 digging을 하기 위한 hyperlink를 제공한다.
+12. 좋은 음원을 끌고올 수 있는 방법에 대한 소개 (ex. Soundcloud?)
+13. 장르의 분기와 역사에 대한 설명 (hiphop에서 테이프 뜯어다 붙이는 것에서부터 시작했다 ㅋㅋ)
+14. 
 
 ## How to facilitate music making?
 
@@ -24,3 +30,8 @@
 07. Low level에서 원하는 음원을 만들어나가기
 08. 사용자 정의 음원 (ex. 호흡소리, 키보드 소리, 떨어지는 소리 등 - ambient?)
 09. (1-06) 동일한 Launchpad 모듈 05번과 같은 수납장 디자인으로 꺼내쓸 수 있도록 하기
+10. (1-03) 음악 제작 창에서 얇은 테두리를 설정하여, 이 테두리가 현재 작업중인 BPM에 맞춰서 반짝이도록 하는 것.
+11. 웹캠을 활용해서 신체 모습에 대한 적절한 왜곡을 통해 흥겨움을 더하기
+12. (second persona에게 bank 사용만으로도 부담스러울 수 있다) layer 위에 layer를 얹는 식으로 하는 UI
+13. (12에 대해서) Drum 쌓고, Bassline 쌓고, Synth 쌓고, 멜로디 쌓고 하는 식으로 시각적으로 쌓아나갈 수 있는 UI
+14. 
