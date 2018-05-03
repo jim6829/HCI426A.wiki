@@ -37,6 +37,19 @@
 31. (second persona) 음악이 잘 쓰인 영상(ex. 광고) 클립 보여주기
 32. (31번에 이어서) 실제로 따라해보기 (이것도 마치 하나의 튜토리얼처럼)
 33. (13, 14번에서 확장) 이론 주제를 다룰 때 오디오 장비를 가상화하여 직접 만져볼 수 있도록 하기 (ex. 테이프 레코더)
+34. 간단한 화성학적 조성법에 대한 학습
+35. Terminology를 잘 이해했는지, 혹은 외웠는지에 대한 퀴즈
+36. 음악적 흐름(빌드-드랍-빌드-드랍, 사비)의 사례를 통한 학습
+37. (5번에서 확장) Phaser, reverb 등의 값에 대한 조절을 자신이 원하는 음악에 대해 하기
+38. 앰프에 붙어있는 Bass-mid-treble 등의 interface에 대한 학습 - 확장성 측면에서 좋을듯
+39. What is mastering?에 대한 사례학습
+40. 리듬감 학습을 위해, 키보드 입력으로 드럼라인 만들기 (리듬게임처럼)
+41. 음 단위에서의 조작에 대해 알아보기 - 음의 Bending과 tremolo에 대한 학습
+42. Guitar Effector interface (modular)
+43. 국가별 음악에 대해 알아보자 Ex. Suomisaundi
+44. 공간감에 대한 학습 By room interface
+45. 대부분 쌓아올리기로 접근했으니, 기존의 음악을 Decompose해보기
+46. Stacatto, legato 등 정말 음악의 기본적인 basic term에 대해 알려주기
 
 ## How to facilitate music making?
 
@@ -78,3 +91,14 @@
 36. (5번에 이어서) 사용자 즐겨찾기 수납함 기능 제공 (내게 필요한 기능만 골라 넣은 수납함)
 37. bank 또한 사용자 즐겨찾기 항목 마련하기
 38. 윈도우처럼 사용자 theme color 지정
+39. 피아노 악보로 export
+41. Freeform remix (모든 음을 random initialize해서 음악 만들기 - 아무음대잔치 ㅋㅋ)
+42. 자신이 만든 Layer를 공유하고 다른 사람의 것을 받는 library
+43. Creative commons license 달아주기
+44. Single board computer (ex. Arduino, Raspberry pie)로 외부음향 조절
+45. 만든 음악에 대한 첨삭 피드백을 위한 덧글 등의 소통창구
+46. 음악의 각 node를 리듬게임상의 note로 변환시켜서 게임으로 연동
+47. Crossfade시 자동 bpm 연동 (많은 어플들에 탑재되어 있듯이)
+48. Auto-glitch/lofi
+49. 걸음속도나 심박수에 맞는 BPM conversion
+50. Line으로 음악적 input을 넣기 (not discrete but continuous)
