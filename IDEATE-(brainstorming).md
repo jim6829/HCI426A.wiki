@@ -102,3 +102,11 @@
 48. Auto-glitch/lofi
 49. 걸음속도나 심박수에 맞는 BPM conversion
 50. Line으로 음악적 input을 넣기 (not discrete but continuous)
+
+# Selection
+(some paperwork done during the post-brainstorming session)
+
+![brainstorm_1](https://github.com/jim6829/HCI426A/blob/master/asset_brainstorm/brainstorm_1.jpg)
+![brainstorm_2](https://github.com/jim6829/HCI426A/blob/master/asset_brainstorm/brainstorm_2.jpg)
+![brainstorm_3](https://github.com/jim6829/HCI426A/blob/master/asset_brainstorm/brainstorm_3.jpg)
+![brainstorm_4](https://github.com/jim6829/HCI426A/blob/master/asset_brainstorm/brainstorm_4.jpg)
