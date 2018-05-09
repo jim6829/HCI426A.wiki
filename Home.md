@@ -8,6 +8,7 @@ Welcome to the HCI426A wiki!
 
 ## Phase 2
 * [Ideate](https://github.com/jim6829/HCI426A/wiki/IDEATE-(brainstorming))
+* [Prototype](https://github.com/jim6829/HCI426A/wiki/Lofi-Prototype)
 
 ## Phase 3
 
